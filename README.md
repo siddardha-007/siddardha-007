@@ -63,7 +63,7 @@ Developing **Machine Learning models** and intelligent systems
 ###  Connect with Me
 
 <div align="center">
-  <a href="https://bvssiddardha.vercel.app/" target="_blank">
+  <a href="https://siddardhabvs.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/siddardha-bangaru/" target="_blank">
